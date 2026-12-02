@@ -7,10 +7,10 @@
     "message": "We are performing maintenance. Please check Discord for announcements and try again later."
   },
   "update": {
-    "latest_version_code": 1580,
+    "latest_version_code": 1570,
     "minimum_version_code": 1530,
-    "latest_version_name": "1.5.8",
-    "force_update": true,
+    "latest_version_name": "1.5.7",
+    "force_update": false,
     "download_url": "https://raw.githubusercontent.com/zyqvolt/SAMPMOBILEX-cache/d2ca7d37d43bb8e670fcf8f336ba03fe3cdfaf5f/app_release.apk",
     "message": "SAMP Mobile X 1.5.8: Discord activity, Device tab, compact launcher pop-ups and a round passenger button."
   }
