@@ -7,13 +7,13 @@
     "message": "We are performing maintenance. Please check Discord for announcements and try again later."
   },
   "update": {
-    "latest_version_code": 1570,
+    "latest_version_code": 1590,
     "minimum_version_code": 1530,
-    "latest_version_name": "1.5.7",
+    "latest_version_name": "1.5.9",
     "force_update": false,
     "download_url": "https://github.com/zyqvolt/SAMPMOBILEX-cache/tree/main/plus",
-    "message": "SAMP Mobile X Plus 1.5.8: Discord activity, Device tab, compact launcher pop-ups and a round passenger button.",
-    "download_url_arm32": "https://raw.githubusercontent.com/zyqvolt/SAMPMOBILEX-cache/b96c8645dada412740b1d0f2113bb63eca5df451/plus/app_release_32.apk",
-    "download_url_arm64": "https://raw.githubusercontent.com/zyqvolt/SAMPMOBILEX-cache/b96c8645dada412740b1d0f2113bb63eca5df451/plus/app_release_64.apk"
+    "message": "SAMP Mobile X Plus 1.5.9: CEF servers work on every omp-cef version, a new CEF server version setting, and Discord activity.",
+    "download_url_arm32": "https://raw.githubusercontent.com/zyqvolt/SAMPMOBILEX-cache/06461d1e0add37769f5b1d446bb732bace211019/plus/app_release_32.apk",
+    "download_url_arm64": "https://raw.githubusercontent.com/zyqvolt/SAMPMOBILEX-cache/06461d1e0add37769f5b1d446bb732bace211019/plus/app_release_64.apk"
   }
 }

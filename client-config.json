@@ -7,11 +7,11 @@
     "message": "We are performing maintenance. Please check Discord for announcements and try again later."
   },
   "update": {
-    "latest_version_code": 1570,
+    "latest_version_code": 1590,
     "minimum_version_code": 1530,
-    "latest_version_name": "1.5.7",
+    "latest_version_name": "1.5.9",
     "force_update": false,
-    "download_url": "https://raw.githubusercontent.com/zyqvolt/SAMPMOBILEX-cache/d2ca7d37d43bb8e670fcf8f336ba03fe3cdfaf5f/app_release.apk",
-    "message": "SAMP Mobile X 1.5.8: Discord activity, Device tab, compact launcher pop-ups and a round passenger button."
+    "download_url": "https://raw.githubusercontent.com/zyqvolt/SAMPMOBILEX-cache/06461d1e0add37769f5b1d446bb732bace211019/app_release.apk",
+    "message": "SAMP Mobile X 1.5.9: CEF servers work on every omp-cef version, a new CEF server version setting, and Discord activity."
   }
 }
