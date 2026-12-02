@@ -7,11 +7,11 @@
     "message": "We are performing maintenance. Please check Discord for announcements and try again later."
   },
   "update": {
-    "latest_version_code": 1570,
+    "latest_version_code": 1580,
     "minimum_version_code": 1530,
-    "latest_version_name": "1.5.7",
+    "latest_version_name": "1.5.8",
     "force_update": true,
-    "download_url": "https://raw.githubusercontent.com/zyqvolt/SAMPMOBILEX-cache/31c79010508788c82d697e93c2c377518c566592/app_release.apk",
-    "message": "SAMP Mobile X 1.5.7: plays like PC SA-MP R5, Modern buttons, new launcher look and CEF fixes."
+    "download_url": "https://raw.githubusercontent.com/zyqvolt/SAMPMOBILEX-cache/d2ca7d37d43bb8e670fcf8f336ba03fe3cdfaf5f/app_release.apk",
+    "message": "SAMP Mobile X 1.5.8: Discord activity, Device tab, compact launcher pop-ups and a round passenger button."
   }
 }
