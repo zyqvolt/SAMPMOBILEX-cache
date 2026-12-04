@@ -2,7 +2,7 @@
   "schema_version": 1,
   "app_enabled": true,
   "maintenance": {
-    "enabled": false,
+    "enabled": true,
     "title": "SAMP Mobile X Shuttin down",
     "message": "An app shutdown because of lack of support, thanks for using it, you may use other stable client such as thunder instead"
   },
