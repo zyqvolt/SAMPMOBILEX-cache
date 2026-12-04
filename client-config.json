@@ -3,8 +3,8 @@
   "app_enabled": true,
   "maintenance": {
     "enabled": true,
-    "title": "SAMP Mobile X Shuttin down",
-    "message": "An app shutdown because of lack of support, thanks for using it, you may use other stable client such as thunder instead"
+    "title": "SAMP Mobile X says FareWell",
+    "message": "Sad to say that SAMP MOBILE X is shutting down because of lack of support, thanks for using and being part of it, you may use other stable client such as thunder instead"
   },
   "update": {
     "latest_version_code": 1590,
