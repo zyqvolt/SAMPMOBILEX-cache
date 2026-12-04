@@ -3,8 +3,8 @@
   "app_enabled": true,
   "maintenance": {
     "enabled": false,
-    "title": "SAMP Mobile X Maintenance",
-    "message": "We are performing maintenance. Please check Discord for announcements and try again later."
+    "title": "SAMP Mobile X Shuttin down",
+    "message": "An app shutdown because of lack of support, thanks for using it."
   },
   "update": {
     "latest_version_code": 1590,
