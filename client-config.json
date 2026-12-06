@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "app_enabled": false,
+  "app_enabled": true,
   "maintenance": {
     "enabled": true,
     "title": "SAMP Mobile X says FareWell",
