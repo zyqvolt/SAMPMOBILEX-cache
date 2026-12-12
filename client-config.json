@@ -2,7 +2,7 @@
   "schema_version": 1,
   "app_enabled": true,
   "maintenance": {
-    "enabled": true,
+    "enabled": false,
     "title": "SAMP Mobile X says FareWell",
     "message": "Sad to say that SAMP MOBILE X is shutting down because of lack of support, thanks for using and being part of it, you may use other stable client such as thunder instead"
   },
