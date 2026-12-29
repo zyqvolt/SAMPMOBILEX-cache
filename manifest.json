@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-15T11:19:11.021436+00:00",
+  "generatedAt": "2026-12-29T01:52:54.474163+00:00",
   "baseUrl": "https://raw.githubusercontent.com/zyqvolt/SAMPMOBILEX-cache/main/",
   "fileCount": 465,
   "totalBytes": 2706888755,
@@ -3528,10 +3528,10 @@
     {
       "path": "texdb/samp.img",
       "size": 36947968,
-      "crc32": "7571FCE6",
+      "crc32": "8E930BA0",
       "url": "https://github.com/zyqvolt/SAMPMOBILEX-cache/releases/download/cache-v1/texdb__samp.img",
       "asset": "texdb__samp.img",
-      "assetId": 750738472
+      "assetId": 962108405
     },
     {
       "path": "texdb/samp/samp.dxt.dat",
