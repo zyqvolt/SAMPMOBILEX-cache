@@ -3528,10 +3528,10 @@
     {
       "path": "texdb/samp.img",
       "size": 36947968,
-      "crc32": "8E930BA0",
-      "url": "https://github.com/zyqvolt/SAMPMOBILEX-cache/releases/download/cache-v1/texdb__samp.img?v=8E930BA0",
+      "crc32": "7571FCE6",
+      "url": "https://github.com/zyqvolt/SAMPMOBILEX-cache/releases/download/cache-v1/texdb__samp.img?v=7571FCE6",
       "asset": "texdb__samp.img",
-      "assetId": 962108405
+      "assetId": 962228675
     },
     {
       "path": "texdb/samp/samp.dxt.dat",
